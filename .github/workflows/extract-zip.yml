@@ -1,0 +1,62 @@
+name: Auto Extract ZIP
+
+# Repo ke main page par koi bhi .zip upload/push karo,
+# ye workflow use extract karke files repo me commit kar dega aur zip delete kar dega.
+on:
+  push:
+    paths:
+      - '*.zip'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Extract zip files
+        shell: bash
+        run: |
+          set -e
+          shopt -s nullglob
+          ZIPS=(*.zip)
+          if [ ${#ZIPS[@]} -eq 0 ]; then
+            echo "No zip found in repo root."
+            exit 0
+          fi
+          for z in "${ZIPS[@]}"; do
+            echo "Extracting $z"
+            rm -rf /tmp/extract && mkdir /tmp/extract
+            unzip -q "$z" -d /tmp/extract
+
+            # Agar zip ke andar sirf ek top-level folder hai (jaise M7SApp/), to usi ko root bana do
+            COUNT=$(find /tmp/extract -mindepth 1 -maxdepth 1 | wc -l)
+            if [ "$COUNT" -eq 1 ] && [ -d "$(find /tmp/extract -mindepth 1 -maxdepth 1)" ]; then
+              SRC="$(find /tmp/extract -mindepth 1 -maxdepth 1)"
+            else
+              SRC=/tmp/extract
+            fi
+
+            # .github folder skip: GITHUB_TOKEN workflow files push nahi kar sakta
+            rsync -a --exclude='.github' "$SRC"/ ./
+            git rm -q --cached "$z" || true
+            rm -f "$z"
+          done
+
+      - name: Commit extracted files
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Nothing to commit."
+          else
+            git commit -m "Auto extract zip"
+            git push
+          fi
