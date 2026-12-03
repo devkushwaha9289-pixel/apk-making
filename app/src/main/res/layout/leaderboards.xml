@@ -1,0 +1,87 @@
+<LinearLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:app="http://schemas.android.com/apk/res-auto"
+	xmlns:tools="http://schemas.android.com/tools"
+	android:layout_width="match_parent"
+	android:layout_height="match_parent"
+	android:orientation="vertical">
+	<LinearLayout
+		android:id="@+id/linear105"
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:layout_margin="5dp"
+		android:padding="6dp"
+		android:background="#FFFFFF"
+		android:gravity="center_vertical"
+		android:orientation="horizontal">
+		<TextView
+			android:id="@+id/level"
+			android:focusable="false"
+			android:layout_width="0dp"
+			android:layout_height="0dp"
+			android:layout_marginLeft="5dp"
+			android:layout_marginRight="5dp"
+			android:padding="8dp"
+			android:text="Level"
+			android:textSize="14sp"
+			android:textColor="#FFFFFF" />
+		<TextView
+			android:id="@+id/rank"
+			android:focusable="false"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:padding="8dp"
+			android:gravity="center_vertical"
+			android:text="Rank"
+			android:textSize="14sp"
+			android:textStyle="bold"
+			android:textColor="#607D8B"
+			android:layout_weight="1" />
+		<LinearLayout
+			android:id="@+id/linear107"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:paddingLeft="6dp"
+			android:orientation="vertical"
+			android:layout_weight="1">
+			<TextView
+				android:id="@+id/teamname"
+				android:focusable="false"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:paddingLeft="10dp"
+				android:paddingTop="2dp"
+				android:paddingRight="10dp"
+				android:paddingBottom="2dp"
+				android:text="Team Name"
+				android:textSize="14sp"
+				android:textStyle="bold"
+				android:textColor="#000000" />
+			<TextView
+				android:id="@+id/textview1"
+				android:focusable="false"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:paddingLeft="10dp"
+				android:paddingTop="2dp"
+				android:paddingRight="10dp"
+				android:paddingBottom="2dp"
+				android:text="number "
+				android:textSize="14sp"
+				android:textStyle="bold"
+				android:textColor="#607D8B" />
+		</LinearLayout>
+		<TextView
+			android:id="@+id/points"
+			android:focusable="false"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:padding="8dp"
+			android:gravity="center_horizontal|center_vertical"
+			android:text="Total Amount Win"
+			android:textSize="14sp"
+			android:textStyle="bold"
+			android:textColor="#3F51B5"
+			android:layout_weight="1" />
+	</LinearLayout>
+</LinearLayout>
