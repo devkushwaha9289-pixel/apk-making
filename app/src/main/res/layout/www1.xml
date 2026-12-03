@@ -1,0 +1,164 @@
+<LinearLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:app="http://schemas.android.com/apk/res-auto"
+	xmlns:tools="http://schemas.android.com/tools"
+	android:layout_width="match_parent"
+	android:layout_height="match_parent"
+	android:orientation="vertical">
+	<TextView
+		android:id="@+id/textview_title"
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:paddingLeft="8dp"
+		android:paddingTop="14dp"
+		android:paddingRight="8dp"
+		android:paddingBottom="14dp"
+		android:background="#3D9CC1"
+		android:gravity="center_horizontal|center_vertical"
+		android:text="Request Withdrawal"
+		android:textSize="18sp"
+		android:textStyle="bold"
+		android:textColor="#FFFFFF"
+		android:focusable="false" />
+	<LinearLayout
+		android:id="@+id/linear_balance"
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:layout_marginLeft="16dp"
+		android:layout_marginTop="18dp"
+		android:layout_marginRight="16dp"
+		android:padding="10dp"
+		android:background="#F5F8FA"
+		android:orientation="horizontal">
+		<LinearLayout
+			android:id="@+id/linear5"
+			android:layout_width="0dp"
+			android:layout_height="wrap_content"
+			android:gravity="center_horizontal|center_vertical"
+			android:orientation="vertical"
+			android:layout_weight="1">
+			<TextView
+				android:id="@+id/textview_coin_title"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:text="Your Coins Value"
+				android:textSize="15sp"
+				android:textStyle="bold"
+				android:textColor="#555555"
+				android:focusable="false" />
+			<TextView
+				android:id="@+id/textview_coin_value"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:layout_marginTop="8dp"
+				android:text="₹2500.00"
+				android:textSize="22sp"
+				android:textColor="#0789B5"
+				android:focusable="false" />
+		</LinearLayout>
+		<TextView
+			android:id="@+id/textview2"
+			android:layout_width="1dp"
+			android:layout_height="65dp"
+			android:background="#CCCCCC"
+			android:textSize="12sp"
+			android:focusable="false" />
+		<LinearLayout
+			android:id="@+id/linear6"
+			android:layout_width="0dp"
+			android:layout_height="wrap_content"
+			android:gravity="center_horizontal|center_vertical"
+			android:orientation="vertical"
+			android:layout_weight="1">
+			<TextView
+				android:id="@+id/textview_winning_title"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:text="Winning Wallet"
+				android:textSize="15sp"
+				android:textStyle="bold"
+				android:textColor="#555555"
+				android:focusable="false" />
+			<TextView
+				android:id="@+id/textview_winning_value"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:layout_marginTop="8dp"
+				android:text="₹500.00"
+				android:textSize="22sp"
+				android:textColor="#0789B5"
+				android:focusable="false" />
+		</LinearLayout>
+	</LinearLayout>
+	<EditText
+		android:id="@+id/edittext_upi"
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:layout_marginLeft="18dp"
+		android:layout_marginTop="25dp"
+		android:layout_marginRight="18dp"
+		android:textSize="16sp"
+		android:textColor="#000000"
+		android:hint="Enter your UPI ID"
+		android:textColorHint="#0789B5"
+		android:singleLine="true"
+		android:focusable="false" />
+	<TextView
+		android:id="@+id/textview_example"
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:layout_marginLeft="18dp"
+		android:layout_marginTop="4dp"
+		android:text="Example: yourname\\@upi"
+		android:textSize="14sp"
+		android:textColor="#666666"
+		android:focusable="false" />
+	<TextView
+		android:id="@+id/textview_note"
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:layout_marginLeft="18dp"
+		android:layout_marginTop="20dp"
+		android:layout_marginRight="18dp"
+		android:text="Note: Make sure your UPI ID is correct."
+		android:textSize="13sp"
+		android:textColor="#000000"
+		android:focusable="false" />
+	<LinearLayout
+		android:id="@+id/linear_buttons"
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:layout_marginTop="25dp"
+		android:paddingLeft="10dp"
+		android:paddingTop="2dp"
+		android:paddingRight="10dp"
+		android:paddingBottom="20dp"
+		android:orientation="horizontal">
+		<TextView
+			android:id="@+id/textview_cancel"
+			android:layout_width="0dp"
+			android:layout_height="50dp"
+			android:layout_marginRight="5dp"
+			android:background="@android:color/transparent"
+			android:gravity="center_horizontal|center_vertical"
+			android:text="CANCEL"
+			android:textSize="15sp"
+			android:textStyle="bold"
+			android:textColor="#0789B5"
+			android:layout_weight="1"
+			android:focusable="false" />
+		<TextView
+			android:id="@+id/textview_next"
+			android:layout_width="0dp"
+			android:layout_height="50dp"
+			android:layout_marginLeft="5dp"
+			android:background="@android:color/transparent"
+			android:gravity="center_horizontal|center_vertical"
+			android:text="NEXT"
+			android:textSize="15sp"
+			android:textStyle="bold"
+			android:textColor="#0789B5"
+			android:layout_weight="1"
+			android:focusable="false" />
+	</LinearLayout>
+</LinearLayout>

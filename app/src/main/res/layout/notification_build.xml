@@ -1,0 +1,68 @@
+<LinearLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:app="http://schemas.android.com/apk/res-auto"
+	xmlns:tools="http://schemas.android.com/tools"
+	android:layout_width="match_parent"
+	android:layout_height="match_parent"
+	android:orientation="vertical">
+	<androidx.cardview.widget.CardView
+		android:id="@+id/CardView1"
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:layout_marginBottom="12dp"
+		app:cardBackgroundColor="#2E2E2E"
+		app:cardElevation="10dp"
+		app:cardCornerRadius="20dp">
+		<LinearLayout
+			android:id="@+id/LinearLayout2"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:padding="5dp"
+			android:background="#2E2E2E"
+			android:gravity="center_vertical"
+			android:orientation="horizontal">
+			<ImageView
+				android:id="@+id/ImageView12"
+				android:focusable="false"
+				android:layout_width="50dp"
+				android:layout_height="50dp"
+				android:padding="6dp"
+				android:src="@drawable/file_00000000791071faa8f6d9e823628db6"
+				android:scaleType="fitXY" />
+			<LinearLayout
+				android:id="@+id/linear7"
+				android:layout_width="0dp"
+				android:layout_height="wrap_content"
+				android:orientation="vertical"
+				android:layout_weight="1"
+				android:layout_marginStart="10dp">
+				<TextView
+					android:id="@+id/textview7"
+					android:focusable="false"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:text="ATTENTION PLAYERS"
+					android:textSize="14sp"
+					android:textStyle="bold"
+					android:textColor="#FFFFFF" />
+				<TextView
+					android:id="@+id/textview8"
+					android:focusable="false"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:layout_marginTop="4dp"
+					android:text="Time : 2025-10-27 12:19:42"
+					android:textSize="12sp"
+					android:textColor="#FFFFFF" />
+			</LinearLayout>
+			<ImageView
+				android:id="@+id/ImageView2"
+				android:focusable="false"
+				android:layout_width="40dp"
+				android:layout_height="40dp"
+				android:src="@drawable/ic_navigate_next_grey"
+				android:scaleType="fitXY"
+				android:layout_gravity="center_horizontal|center_vertical" />
+		</LinearLayout>
+	</androidx.cardview.widget.CardView>
+</LinearLayout>

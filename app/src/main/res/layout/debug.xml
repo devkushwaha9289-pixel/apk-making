@@ -1,0 +1,105 @@
+<LinearLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:app="http://schemas.android.com/apk/res-auto"
+	xmlns:tools="http://schemas.android.com/tools"
+	android:layout_width="match_parent"
+	android:layout_height="match_parent"
+	android:orientation="vertical">
+	<LinearLayout
+		android:id="@+id/linear3"
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:padding="18dp"
+		android:background="#FFFFFF"
+		android:orientation="vertical"
+		android:elevation="4dp">
+		<TextView
+			android:id="@+id/textview5"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:text="CRASH REPORT"
+			android:textSize="12sp"
+			android:textStyle="bold"
+			android:textColor="#D93025"
+			android:letterSpacing="0.08" />
+		<TextView
+			android:id="@+id/textview6"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:layout_marginTop="8dp"
+			android:text="Oops! Something went wrong"
+			android:textSize="21sp"
+			android:textStyle="bold"
+			android:textColor="#172B4D" />
+		<TextView
+			android:id="@+id/textview7"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:layout_marginTop="6dp"
+			android:text="Crash details are shown below. You can scroll, select and copy the error."
+			android:textSize="13sp"
+			android:textColor="#68778D" />
+	</LinearLayout>
+	<LinearLayout
+		android:id="@+id/linear4"
+		android:layout_width="match_parent"
+		android:layout_height="0dp"
+		android:layout_marginTop="14dp"
+		android:layout_marginBottom="14dp"
+		android:padding="12dp"
+		android:background="#FFFFFF"
+		android:orientation="vertical"
+		android:layout_weight="1"
+		android:elevation="4dp">
+		<TextView
+			android:id="@+id/textview8"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:paddingBottom="10dp"
+			android:text="ERROR DETAILS"
+			android:textSize="12sp"
+			android:textStyle="bold"
+			android:textColor="#D93025" />
+		<ScrollView
+			android:id="@+id/errorScroll"
+			android:layout_width="match_parent"
+			android:layout_height="0dp"
+			android:layout_weight="1"
+			android:fillViewport="true"
+			android:scrollbars="vertical">
+			<TextView
+				android:id="@+id/tvError"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:padding="8dp"
+				android:text="Waiting for crash details..."
+				android:textSize="12sp"
+				android:textColor="#263238"
+				android:fontFamily="monospace"
+				android:textIsSelectable="true"
+				android:breakStrategy="simple"
+				android:hyphenationFrequency="none" />
+		</ScrollView>
+	</LinearLayout>
+	<Button
+		android:id="@+id/btnReopen"
+		android:layout_width="match_parent"
+		android:layout_height="52dp"
+		android:text="↻  REOPEN APP"
+		android:textSize="14sp"
+		android:textStyle="bold"
+		android:textColor="#FFFFFF"
+		android:backgroundTint="#1769FF"
+		android:stateListAnimator="@null" />
+	<Button
+		android:id="@+id/btnClose"
+		android:layout_width="match_parent"
+		android:layout_height="48dp"
+		android:layout_marginTop="8dp"
+		android:text="CLOSE APP"
+		android:textSize="13sp"
+		android:textStyle="bold"
+		android:textColor="#D93025"
+		android:backgroundTint="#FCE8E6"
+		android:stateListAnimator="@null" />
+</LinearLayout>
