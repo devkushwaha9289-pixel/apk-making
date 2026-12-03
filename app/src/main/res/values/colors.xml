@@ -1,0 +1,7 @@
+<resources>
+	<color name="colorPrimary">#23283B</color>
+	<color name="colorPrimaryDark">#23283B</color>
+	<color name="colorAccent">#FF7900</color>
+	<color name="colorControlHighlight">#000000</color>
+	<color name="colorControlNormal">#031D38</color>
+</resources>

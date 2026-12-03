@@ -1,0 +1,76 @@
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:app="http://schemas.android.com/apk/res-auto"
+	xmlns:tools="http://schemas.android.com/tools"
+	android:id="@+id/_coordinator"
+	android:layout_width="match_parent"
+	android:layout_height="match_parent">
+	<com.google.android.material.appbar.AppBarLayout
+		android:id="@+id/_app_bar"
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:theme="@style/AppTheme.AppBarOverlay">
+		<androidx.appcompat.widget.Toolbar
+			android:id="@+id/_toolbar"
+			android:layout_width="match_parent"
+			android:layout_height="?attr/actionBarSize"
+			android:background="?attr/colorPrimary"
+			app:popupTheme="@style/AppTheme.PopupOverlay" />
+	</com.google.android.material.appbar.AppBarLayout>
+	<LinearLayout
+		android:layout_width="match_parent"
+		android:layout_height="match_parent"
+		android:orientation="vertical"
+		app:layout_behavior="@string/appbar_scrolling_view_behavior">
+		<LinearLayout
+			android:id="@+id/LinearLayout2"
+			android:layout_width="match_parent"
+			android:layout_height="80dp"
+			android:paddingTop="20dp"
+			android:paddingBottom="20dp"
+			android:background="#23283B"
+			android:gravity="center_horizontal|center_vertical"
+			android:orientation="horizontal"
+			android:layout_gravity="center_horizontal|center_vertical">
+			<TextView
+				android:id="@+id/TextView1"
+				android:layout_width="wrap_content"
+				android:layout_height="match_parent"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="10dp"
+				android:paddingLeft="15dp"
+				android:paddingTop="2dp"
+				android:paddingRight="15dp"
+				android:paddingBottom="2dp"
+				android:background="#FFFFFF"
+				android:gravity="center_vertical"
+				android:text="Redeem Rewards"
+				android:textSize="20sp"
+				android:textStyle="bold"
+				android:textColor="#000000" />
+			<TextView
+				android:id="@+id/TextView2"
+				android:layout_width="wrap_content"
+				android:layout_height="match_parent"
+				android:layout_marginLeft="10dp"
+				android:layout_marginRight="10dp"
+				android:paddingLeft="15dp"
+				android:paddingTop="2dp"
+				android:paddingRight="15dp"
+				android:paddingBottom="2dp"
+				android:background="#F44336"
+				android:gravity="center_vertical"
+				android:text="Winning Coins"
+				android:textSize="20sp"
+				android:textStyle="bold"
+				android:textColor="#000000" />
+		</LinearLayout>
+		<ListView
+			android:id="@+id/ListView1"
+			android:layout_width="match_parent"
+			android:layout_height="match_parent"
+			android:padding="8dp"
+			android:choiceMode="none"
+			tools:listitem="@layout/pay2" />
+	</LinearLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>
